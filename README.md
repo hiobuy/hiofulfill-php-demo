@@ -1,5 +1,7 @@
 # HIOFULFILL PHP Open API Demo
 
+**中文** · [English](README.en.md) · [Русский](README.ru.md)
+
 PHP 接入示例，含可单独使用的 [SDK](sdk/)、[命令行示例](examples/) 和离线 Web Demo。支持 Bearer 和 HMAC-SHA256。
 
 [中文接口文档](https://hub.hiobuy.com/portal/docs?lang=zh) · [OpenAPI JSON](https://hub.hiobuy.com/openapi.json?lang=zh) · [Python 示例](https://github.com/hiobuy/hiofulfill-python-demo)
